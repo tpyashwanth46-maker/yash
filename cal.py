@@ -1,3 +1,5 @@
 print("first_line")
 print("second_line")
 print("third_line")
+print("another_right_line")
+print("additional_line")
